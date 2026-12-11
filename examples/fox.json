@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/nonogram-md.schema.json",
+  "title": "The Fox",
+  "author": "Drawn by Ottilie Marsh",
+  "theme": "mint",
+  "paper": "a4",
+  "solutions": "back",
+  "puzzles": [
+    {
+      "title": "Fox",
+      "palette": {
+        "o": { "colour": "#f47b20", "name": "Orange" },
+        "k": { "colour": "#22272b", "name": "Black" }
+      },
+      "grid": [
+        ".k...........k.",
+        "kkk.........kkk",
+        "ooo.........ooo",
+        "oooo.......oooo",
+        "ooooo.....ooooo",
+        "ooooooooooooooo",
+        "ooooooooooooooo",
+        "ooo.kooooo.kooo",
+        "ooo.kooooo.kooo",
+        ".ooooooooooooo.",
+        "..ooo.....ooo..",
+        "...ooo.k.ooo...",
+        "....ookkkoo....",
+        ".....ookoo.....",
+        "......ooo......"
+      ]
+    }
+  ]
+}

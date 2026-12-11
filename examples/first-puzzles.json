@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/nonogram-md.schema.json",
+  "title": "My First Picture Puzzles",
+  "subtitle": "Ten little grids for rainy afternoons",
+  "author": "Made for Class 3 by Ms Odile Brandt",
+  "intro": "Each number tells you how many squares to colour in a row or a column.\nTwo numbers mean two groups, with a gap between them.\nColour the squares you are sure about. Put a dot in the ones that stay empty.",
+  "theme": "playroom",
+  "paper": "a4",
+  "cover": true,
+  "perPage": 4,
+  "solutions": "end",
+  "puzzles": [
+    { "title": "Heart", "grid": [".#.#.", "#####", "#####", ".###.", "..#.."] },
+    { "title": "House", "grid": ["..#..", ".###.", "#####", "##.##", "##.##"] },
+    { "title": "Tree", "grid": ["..#..", ".###.", "#####", "..#..", "..#.."] },
+    { "title": "Boat", "grid": ["..#..", "..##.", "..#.#", "#####", ".###."] },
+    { "title": "Mug", "grid": ["###..", "#####", "###.#", "#####", "###.."] },
+    { "title": "Umbrella", "grid": [".###.", "#####", "..#..", "..#..", ".##.."] },
+    { "title": "Fish", "grid": [".....", "#.##.", "#####", "#.##.", "....."] },
+    { "title": "Arrow", "grid": ["..#..", ".###.", "#.#.#", "..#..", "..#.."] },
+    {
+      "title": "Mushroom",
+      "grid": [
+        "...####...",
+        ".########.",
+        "###.######",
+        "##########",
+        "######.###",
+        "...####...",
+        "...#..#...",
+        "...####...",
+        "..######..",
+        ".########."
+      ]
+    },
+    {
+      "title": "Cat",
+      "grid": [
+        "#........#",
+        "##......##",
+        "###....###",
+        "##########",
+        "##.####.##",
+        "##########",
+        "####..####",
+        "#.######.#",
+        ".#......#.",
+        "..######.."
+      ]
+    }
+  ]
+}

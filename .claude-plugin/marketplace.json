@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "nonogram-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Draw a picture in text, get a nonogram puzzle that reveals it. Install via /plugin marketplace add isatimur/nonogram-md or npx skills add isatimur/nonogram-md.",
+  "plugins": [
+    {
+      "name": "nonogram-md",
+      "source": "./",
+      "description": "nonogram-md skill: text pictures → JSON → one-solution proof → theme previews → printable puzzle book.",
+      "homepage": "https://isatimur.github.io/nonogram-md/",
+      "license": "MIT",
+      "keywords": ["nonogram", "picross", "puzzle", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/nonogram-md.schema.json",
+  "title": "Sprite Sheet No. 1",
+  "subtitle": "Four colour puzzles from the Pixel Parlour zine",
+  "author": "Pixel Parlour",
+  "intro": "A coloured number is a run of that colour.\nTwo runs of the same colour need a gap between them.\nTwo runs of different colours may touch.",
+  "theme": "arcade",
+  "paper": "a4",
+  "cover": true,
+  "perPage": 2,
+  "solutions": "end",
+  "puzzles": [
+    {
+      "title": "Invader",
+      "palette": { "g": { "colour": "#1fa35c", "name": "Green" } },
+      "grid": [
+        "..g.....g..",
+        "...g...g...",
+        "..ggggggg..",
+        ".gg.ggg.gg.",
+        "ggggggggggg",
+        "g.ggggggg.g",
+        "g.g.....g.g",
+        "...gg.gg..."
+      ]
+    },
+    {
+      "title": "Extra life",
+      "palette": {
+        "r": { "colour": "#e0263c", "name": "Red" },
+        "p": { "colour": "#ff9db0", "name": "Pink" }
+      },
+      "grid": [".rr.rr.", "rprrrrr", "rprrrrr", "rrrrrrr", ".rrrrr.", "..rrr..", "...r..."]
+    },
+    {
+      "title": "Power-up",
+      "palette": {
+        "r": { "colour": "#e0263c", "name": "Red" },
+        "s": { "colour": "#f2c79b", "name": "Sand" },
+        "k": { "colour": "#14143a", "name": "Ink" }
+      },
+      "grid": [
+        "...rrrr...",
+        ".rr.rrrrr.",
+        "rr...rrr.r",
+        "rrr.rrrr.r",
+        "rrrrrrrrrr",
+        "rrrrrrrrrr",
+        "..sksskss.",
+        "..ssssss..",
+        "..ssssss..",
+        "...ssss..."
+      ]
+    },
+    {
+      "title": "Ghost",
+      "palette": {
+        "b": { "colour": "#2438d6", "name": "Blue" },
+        "k": { "colour": "#14143a", "name": "Ink" }
+      },
+      "grid": [
+        "...bbbb...",
+        "..bbbbbb..",
+        ".bbbbbbbb.",
+        ".b..bb..bb",
+        ".b.kbb.kbb",
+        "bbbbbbbbbb",
+        "bbbbbbbbbb",
+        "bbbbbbbbbb",
+        "bb.bb.bb.b",
+        "b...b..b.."
+      ]
+    }
+  ]
+}

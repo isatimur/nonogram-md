@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nonogram social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: linear-gradient(180deg, #fbfdfc, #eaf5ef); color: #22272b; font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; position: relative; }
+  .copy { position: absolute; left: 80px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { display: flex; align-items: center; gap: 16px; }
+  .name svg { width: 64px; height: 64px; }
+  h1 { font-weight: 800; font-size: 112px; line-height: 1; letter-spacing: -.06em; }
+  p { font-size: 34px; line-height: 1.25; color: #3a4249; font-weight: 500; max-width: 520px; letter-spacing: -.02em; }
+  .tags { font: 700 20px/1 ui-monospace, "SF Mono", Menlo, monospace; display: flex; gap: 14px; margin-top: 8px; }
+  .tags span { background: #1d7a54; color: #fff; padding: 10px 14px; border-radius: 8px; }
+  .tags span + span { background: #fff; color: #22272b; border: 2px solid #22272b; padding: 8px 12px; }
+  .card { position: absolute; width: 330px; height: 420px; overflow: hidden; background: #f6f6f2; box-shadow: 0 2px 4px rgba(0,0,0,.12), 0 28px 56px rgba(50,35,10,.28); }
+  .card img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+  .back { right: 70px; top: 70px; transform: rotate(6deg); }
+  .front { right: 330px; top: 150px; transform: rotate(-5deg); }
+  .rule { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #1d7a54; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name"><svg viewBox="0 0 34 34"><rect x="2" y="12" width="9" height="9" fill="#5fd3a8"/><rect x="2" y="21" width="9" height="9" fill="#1d7a54"/><rect x="13" y="14" width="9" height="9" fill="#1d7a54"/><rect x="13" y="3" width="9" height="9" fill="#5fd3a8"/><rect x="24" y="3" width="9" height="9" fill="#1d7a54"/></svg></div>
+    <h1>nonogram</h1>
+    <p>Draw a picture in text, get a nonogram puzzle that reveals it.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <div class="card back"><img src="../../site/shots/hero-solved.jpg" alt=""></div>
+  <div class="card front"><img src="../../site/shots/hero-puzzle.jpg" alt=""></div>
+  <div class="rule"></div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonogram: draw a picture in text, get a puzzle that reveals it</title>
+<meta name="description" content="Draw a picture in text, get a nonogram puzzle that reveals it. An open-source agent skill and zero-dependency Node CLI. Every puzzle has one solution.">
+<link rel="canonical" href="https://isatimur.github.io/nonogram-md/">
+<meta name="theme-color" content="#f7faf8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nonogram">
+<meta property="og:description" content="Draw a picture in text, get a nonogram puzzle that reveals it.">
+<meta property="og:url" content="https://isatimur.github.io/nonogram-md/">
+<meta property="og:image" content="https://isatimur.github.io/nonogram-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Nonogram: Draw a picture in text, get a nonogram puzzle that reveals it.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Nonogram home"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="12" width="9" height="9" fill="#5fd3a8"/><rect x="2" y="23" width="9" height="9" fill="#1d7a54" transform="translate(0 -2)"/><rect x="13" y="12" width="9" height="9" fill="#1d7a54" transform="translate(0 2)"/><rect x="13" y="1" width="9" height="9" fill="#5fd3a8"/><rect x="24" y="1" width="9" height="9" fill="#1d7a54" transform="translate(0 0)"/></svg>nonogram</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a class="on" href="./">Home</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/nonogram-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="desk" aria-hidden="true">
+      <span class="leaf leaf-3"></span><span class="leaf leaf-1"></span><span class="leaf leaf-2"></span>
+      <span class="mug"></span>
+      <figure class="sheet sheet-a"><span class="stamp">Puzzle</span><img src="shots/hero-puzzle.jpg" width="1274" height="1802" alt=""></figure>
+      <figure class="sheet sheet-b"><span class="stamp">Solved</span><img src="shots/hero-solved.jpg" width="1274" height="1802" alt=""></figure>
+      <span class="pen"></span>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="12" width="9" height="9" fill="#5fd3a8"/><rect x="2" y="21" width="9" height="9" fill="#1d7a54"/><rect x="13" y="14" width="9" height="9" fill="#1d7a54"/><rect x="13" y="3" width="9" height="9" fill="#5fd3a8"/><rect x="24" y="3" width="9" height="9" fill="#1d7a54"/></svg>nonogram</h1>
+        <p class="hero-sub">Draw a picture in text. Get a puzzle that reveals it.</p>
+        <p class="lede">Your agent turns a grid of <code>#</code> and <code>.</code> into printable nonogram pages with row and column clues, a puzzle book, and a solutions section. Every puzzle has exactly one solution, proven before it prints.</p>
+        <div class="cta">
+          <a class="btn" href="#install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l6 6-6 6M12 19h8"/></svg>Get started</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/nonogram-md"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>View on GitHub</a>
+        </div>
+        <div class="facts3">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><b>Agent-ready</b><span>A focused skill for coding agents.</span></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><b>Zero dependencies</b><span>One Node script. Nothing to install.</span></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><b>One solution</b><span>A solver proves each puzzle before it prints.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">Draw it, check it, print it</h2>
+      <p class="section-lede">Three steps. Your agent runs them; you pick the pictures.</p>
+      <ol class="steps">
+        <li>
+          <h3>Draw in text</h3>
+          <p>Each picture is a list of rows. A hash is a filled cell, a dot is an empty one. Up to 30 by 30, with a small colour palette if you want one.</p>
+<pre>"grid": [
+  ".#.#.",
+  "#####",
+  ".###.",
+  "..#.."
+]</pre>
+        </li>
+        <li>
+          <h3>Prove one solution</h3>
+          <p>A line solver and backtracking check every picture. If a puzzle has two solutions, validate fails and names the rows and columns that differ.</p>
+<pre>npx github:isatimur/nonogram-md validate book.json</pre>
+        </li>
+        <li>
+          <h3>Render the book</h3>
+          <p>You get clues sized to fit, guide lines every five cells, a cover, and a solutions section. Open the HTML to print, or export a PDF.</p>
+<pre>npx github:isatimur/nonogram-md render book.json --theme mint</pre>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five typefaces</h2>
+      <p class="section-lede">Every image is real engine output: the same puzzle, one page per theme. Open one to see the whole book.</p>
+      <div class="themes">
+        <figure><a href="examples/fox-mint.html"><img src="shots/mint.jpg" width="1440" height="1760" loading="lazy" alt="Mint theme: a monospace puzzle page with mint row bands and graphite clues"></a><figcaption><b>mint</b>Mono type, mint bands, graphite ink.</figcaption></figure>
+        <figure><a href="examples/sunday-grid-gazette.html"><img src="shots/gazette.jpg" width="1440" height="1760" loading="lazy" alt="Gazette theme: a newsprint puzzle page with fine rules"></a><figcaption><b>gazette</b>Broadsheet serif on newsprint, fine rules.</figcaption></figure>
+        <figure><a href="examples/sprite-sheet-arcade.html"><img src="shots/arcade.jpg" width="1440" height="1760" loading="lazy" alt="Arcade theme: a puzzle page with pixel headings and yellow row bands"></a><figcaption><b>arcade</b>Pixel headings, cobalt ink, yellow highlight.</figcaption></figure>
+        <figure><a href="examples/oekaki-ja-indigo.html"><img src="shots/indigo.jpg" width="1440" height="1760" loading="lazy" alt="Indigo theme: a calm puzzle page in indigo ink"></a><figcaption><b>indigo</b>Deep blue ink and quiet margins.</figcaption></figure>
+        <figure><a href="examples/first-puzzles-playroom.html"><img src="shots/playroom.jpg" width="1440" height="1760" loading="lazy" alt="Playroom theme: a bright, rounded puzzle page for children"></a><figcaption><b>playroom</b>Round, bright and kind to small hands.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples to open</h2>
+      <p class="section-lede">Seven books, from a ten-puzzle starter to a 30 by 30 evening puzzle. Right-to-left and Japanese text work too.</p>
+      <ul class="examples">
+        <li><a href="examples/first-puzzles-playroom.html"><b>My First Picture Puzzles</b><span>Ten small grids for a primary class.</span><em>10 puzzles / 5x5 to 10x10</em></a></li>
+        <li><a href="examples/fox-mint.html"><b>The Fox</b><span>One colour puzzle with a palette key.</span><em>1 puzzle / 15x15 / colour</em></a></li>
+        <li><a href="examples/sunday-grid-gazette.html"><b>The Sunday Grid</b><span>Three harbour pictures in newspaper style.</span><em>3 puzzles / up to 20x20</em></a></li>
+        <li><a href="examples/sprite-sheet-arcade.html"><b>Sprite Sheet No. 1</b><span>Four colour puzzles for a zine.</span><em>4 puzzles / colour</em></a></li>
+        <li><a href="examples/oekaki-ja-indigo.html"><b>お絵かきロジック</b><span>A Japanese puzzle book.</span><em>4 puzzles / Japanese</em></a></li>
+        <li><a href="examples/small-pictures-ar-mint.html"><b>ألغاز الصور الصغيرة</b><span>An Arabic book, laid out right to left.</span><em>6 puzzles / Arabic / RTL</em></a></li>
+        <li><a href="examples/ships-wheel-indigo.html"><b>The Long Evening Puzzle</b><span>One 30 by 30 puzzle on US Letter.</span><em>1 puzzle / 30x30</em></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/nonogram-md
+/plugin install nonogram-md@nonogram-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/nonogram-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/nonogram-md render book.json --out book.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export uses Playwright when you have it.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">nonogram</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/nonogram-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

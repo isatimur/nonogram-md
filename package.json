@@ -1,0 +1,55 @@
+{
+  "name": "nonogram-md",
+  "version": "0.1.0",
+  "description": "Draw a picture in text, get a nonogram puzzle that reveals it. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "nonogram-md": "cli/nonogram-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "skill-kit check",
+    "print-check": "skill-kit print-check",
+    "site": "node scripts/build-site.mjs",
+    "og": "skill-kit og",
+    "shots": "skill-kit shots"
+  },
+  "devDependencies": {
+    "skill-kit": "github:isatimur/skill-kit#v1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "nonogram",
+    "puzzle",
+    "picross",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli",
+    "print"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/nonogram-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/nonogram-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/nonogram-md/issues"
+  },
+  "license": "MIT",
+  "skill-kit": {
+    "iconBg": "#f7faf8"
+  }
+}

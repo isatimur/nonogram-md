@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Nonogram",
+      "description": "Draw a picture in text, get a nonogram puzzle that reveals it.",
+      "skills": ["nonogram-md"]
+    }
+  ]
+}
