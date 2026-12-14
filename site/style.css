@@ -152,7 +152,8 @@ section { padding-block: 88px; }
   .desk { position: relative; inset: auto; height: 560px; margin-top: 40px; }
   .desk::before { background: linear-gradient(180deg, var(--paper) 0, rgba(247, 250, 248, 0) 18%); }
   .hero { display: flex; flex-direction: column; }
-  .hero-grid { padding-bottom: 0; }
+  .hero-grid { order: 1; padding-bottom: 0; }
+  .desk { order: 2; }
   .sheet-a { left: 6%; top: 70px; }
   .sheet-b { left: auto; right: 6%; top: 120px; }
   .themes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
